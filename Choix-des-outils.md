@@ -5,8 +5,8 @@
 # Environnement de déploiement
 
 - OS : Debian 11
-- Serveur applicatif :  
-- Moteur de bdd : MySQL
+- Serveur applicatif : Apache Tomcat 10.0.11. Serveur applicatif le plus répandu (solutions à des problèmes plus facilement trouvable grâce à la communauté) et bien documenté (selon nous). 
+- Moteur de bdd : MySQL 
 
 
 # Organisation
