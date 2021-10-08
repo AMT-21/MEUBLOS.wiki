@@ -1,6 +1,6 @@
 # Framework
 
-- Java 8 - J2EE Spring Boot car permet l'ajout facile de modules => flexibilité. C'est aussi un framework très populaire ce qui nous permettra de trouver de la documentation / aide en ligne facilement  
+- Java 8 - J2EE Spring Spring car utilisant l'injection de dépendance permet de facilement ajouter des modules ou "briques". C'est un framework très connu et on aura peu de peine à trouver de la documentation en ligne. Utilisation de SpringBoot pour rapidement démarrer le projet.
 
 # Environnement de déploiement
 
