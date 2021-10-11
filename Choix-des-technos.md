@@ -12,4 +12,4 @@
 # Organisation
 
 - Communication : MS Teams, Telegram
-- Backlog : Github Projects
+- Backlog : iceScrum (fourni par M. Glassey)
