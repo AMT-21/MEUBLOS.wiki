@@ -4,9 +4,9 @@
 
 # Environnement de déploiement
 
-- OS : Debian 11
+- OS : Debian 11. Installé par défaut sur l'instance Amazon. Compatible avec Tomcat et MySQL
 - Serveur applicatif : Apache Tomcat 10.0.11. Serveur applicatif le plus répandu (solutions à des problèmes plus facilement trouvable grâce à la communauté) et bien documenté (selon nous). 
-- Moteur de bdd : MySQL 
+- Moteur de bdd : MySQL. Bien connu par les membres de l'équipe
 
 
 # Organisation
