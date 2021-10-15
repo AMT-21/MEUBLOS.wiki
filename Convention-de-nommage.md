@@ -7,7 +7,7 @@ Nous allons utilisé git flow. Voici deux diagrammes résumant comment fonctionn
 
 Pour les membres du groupes, un petite [vidéo](https://www.youtube.com/watch?v=1SXpE08hvGs) explicative de 3 minutes qui résume bien le concept de gitflow.
 
-Git offre un commande pour gérer le flow `git flow`. Les membres du groupe initialise leur repo local avec la commande `git flow init` et en prenant tous les nommages par défaut. 
+Git offre un commande pour gérer le flow `git flow`. Les membres du groupe initialise leur repo local avec la commande `git flow init` et en prenant tous les nommages par défaut. Une *cheat-sheet* pour utiliser git-flow [ici](https://danielkummer.github.io/git-flow-cheatsheet/).  
 
 # Java
 
