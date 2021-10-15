@@ -1,8 +1,13 @@
 # Workflow
 
-Nous allons utilisé git-flow. Voici deux diagrammes résumant comment fonctionne gitflow : 
+Nous allons utilisé git flow. Voici deux diagrammes résumant comment fonctionne gitflow : 
 
+![](https://github.com/AMT-21/sprint0/blob/29a4100242243ac353c16b7892fbf63d616777e3/wiki/images/gitflow1.png)  
+![](https://github.com/AMT-21/sprint0/blob/29a4100242243ac353c16b7892fbf63d616777e3/wiki/images/gitflow2.png)
 
+Pour les membres du groupes, un petite [vidéo](https://www.youtube.com/watch?v=1SXpE08hvGs) explicative de 3 minutes qui résume bien le concept de gitflow.
+
+Git offre un commande pour gérer le flow `git flow`. Les membres du groupe initialise leur repo local avec la commande `git flow init` et en prenant tous les nommages par défaut. 
 
 # Java
 
