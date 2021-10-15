@@ -62,3 +62,35 @@ Les fonctions utilisent la notation `camel case` avec la première lettre en min
 exemples :
 `myFunction();`
 `addByte();`
+
+# MySQL
+
+## Base de données
+
+Le nom de la base doit être un seul mot commençant par une majuscule.
+
+exemples :
+`Database`
+`Meublos`
+
+## Tables
+
+Le nom d'une table doit être un seul mot commençant par une majuscule.
+En lisant le nom de la table, on doit savoir ce qu'elle contient.
+
+exemples : 
+`Client`
+`Produits`
+
+## Champs
+
+Les champs doivent respecter la notation `camel case` et commencer par une lettre minuscule.
+
+exemples : 
+`numClient`
+`prix`
+
+## Clés étrangères. 
+
+Une clé étrangère doit référencer clairement dans son nom à quelle table elle est reliée. 
+Par exemple si la table `Ville` a une clé étrangère référençant le champs `id` de la table `Pays`, cette clé peut s'appeler `idPays`  
