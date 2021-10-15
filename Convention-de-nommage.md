@@ -1,3 +1,57 @@
 # Workflow
 
 Branche de fonctionnalités : fb-xxxx
+
+# Java
+
+## Variables 
+
+Les variables doivent respecter la notation `camel case`.
+Chaque variable commence par une lettre minuscule et chaque nouveau mot dans la variable commence par une majuscule.
+
+exemples :
+`uneVariable`
+`unNomDeVariableLong`
+`minuscule` 
+
+Le nom d'une variable doit indiquer ce qu'elle contient et être le moins vague possible. 
+Par exemple pour stocker l'âge d'une personne une variable `age` sera bien plus claire que `number`
+
+Les chiffres et le charactère `_` peuvent être utilisés pour nommer une variable, mais ils ne peuvent pas être le premier charactère de celle-ci.
+
+## Packages
+
+Les packages doivent être nommés en toutes minuscules, et le prefixe d'un package doit être un des noms de domaine de haut niveau (com, edu, gov, mil, net, org ou le code d'identification à deux lettres d'un pays).
+
+exemples : 
+`com.package.sprint`
+`ch.heig.amt`
+
+## Classes
+
+Les classes doivent commencer par une lettre majuscule, et chaque mot interne à la classe doit également commencer par une majuscule.
+
+exemples : 
+`MyClass`
+`MyOtherClass` 
+
+## Interfaces
+
+Les Interfaces doivent respecter la même nomenclature que les classes.
+
+## Constantes
+
+Les constantes doivent être écrites en toutes majuscules et commencer par une lettre. Pour séparer les mots d'une constante, le charactère `_`doit être utilisé.
+
+exemples : 
+
+`final static string COURSE_NAME = "AMT"`
+`final static int LAB_DURATION = 3`
+
+## Fonctions
+
+Les fonctions utilisent la notation `camel case` avec la première lettre en minuscule.
+
+exemples :
+`myFunction();`
+`addByte();`
