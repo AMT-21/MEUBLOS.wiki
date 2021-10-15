@@ -1,6 +1,8 @@
 # Workflow
 
-Branche de fonctionnalités : fb-xxxx
+Nous allons utilisé git-flow. Voici deux diagrammes résumant comment fonctionne gitflow : 
+
+
 
 # Java
 
