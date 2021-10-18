@@ -93,4 +93,4 @@ exemples :
 ## Clés étrangères. 
 
 Une clé étrangère doit référencer clairement dans son nom à quelle table elle est reliée. 
-Par exemple si la table `Ville` a une clé étrangère référençant le champs `id` de la table `Pays`, cette clé peut s'appeler `idPays`  
+Par exemple si la table `Ville` a une clé étrangère référençant le champ `id` de la table `Pays`, cette clé peut s'appeler `idPays`  
