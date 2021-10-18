@@ -12,7 +12,7 @@ Git offre un commande pour gérer le flow `git flow`. Les membres du groupe init
 ## Branches git
 
 - La branche `main` est la branche de "produit fini". Lors des push/merge sur cette branche, l'app est automatiquement déployée sur l'instance Amazon.
-- La branche `dev` est la branche de développement. Normalement, aucun push ne doit être fait directement sur celle-ci. Une branche de feature doit d'abord être créée puis mergé. L'exécution des test est effectuée automatiquement par Travis sur cette branche. 
+- La branche `dev` est la branche de développement. Normalement, aucun push ne doit être fait directement sur celle-ci. Une branche de feature doit d'abord être créée puis mergé (voir git-flow). L'exécution des test est effectuée automatiquement par Travis sur cette branche. 
 
 # Java
 
