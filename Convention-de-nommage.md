@@ -9,6 +9,11 @@ Pour les membres du groupes, un petite [vidéo](https://www.youtube.com/watch?v=
 
 Git offre un commande pour gérer le flow `git flow`. Les membres du groupe initialise leur repo local avec la commande `git flow init` et en prenant tous les nommages par défaut. Une *cheat-sheet* pour utiliser git-flow [ici](https://danielkummer.github.io/git-flow-cheatsheet/).  
 
+## Branches git
+
+- La branche `main` est la branche de "produit fini". Lors des push/merge sur cette branche, l'app est automatiquement déployée sur l'instance Amazon.
+- La branche `dev` est la branche de développement. Normalement, aucun push ne doit être fait directement sur celle-ci. Une branche de feature doit d'abord être créée puis mergé. L'exécution des test est effectuée automatiquement par Travis sur cette branche. 
+
 # Java
 
 ## Variables 
