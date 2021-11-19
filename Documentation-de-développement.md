@@ -1,5 +1,10 @@
 Ci-dessous retrouvez la documentation de développement
 
+# Instructions pour activer le "hot reload"
+
+Il peut être pratique pendant le développement de ne pas avoir à relancer l'application web lorsque l'on fait des changements. On peut activer le hot reload pour que le lancement s'effectue à chaque sauvegarde de code source. Les instructions pour activer cette fonctionnalités peuvent être retrouvées ici https://stackoverflow.com/a/45757497/5661244 
+
+
 # Gestion de la BDD avec JDBC, Hibernate & Flyway
 
 L'application fonctionne avec JDBC pour la création de la BDD, Hibernate pour valider le schéma et Flyway pour la gestion des migrations. Pour pouvoir faire tourner le tout sur votre environnement local, une fois votre serveur MySQL local installé et en route, il vous faudra configurer les accès à celle-ci dans le fichier `applications.properties` :
