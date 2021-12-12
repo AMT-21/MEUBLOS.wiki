@@ -10,6 +10,14 @@ Alternatives considérées :
 - J2EE : n'est pas open-source (propriété de Oracle). D'après les avis, on a déterminé que l'utilisation de Spring était prédominante aujourd'hui car moins complexe et lourd que JavaEE.
 - Les autres technologies web comme PHP (framework Laravel), JavaScript (framework React / Vue) n'étaient pas utilisables car la contrainte était Java 8.
 
+# Moteur de template
+
+- Thymeleaf : est très bien intégré à Spring Boot. Il utilise la syntaxe HTML 5 standard. Les tests de Spring MVC sont également bien intégré, on peut ainsi effectuer des tests (assertions) sur le rendu d'un template facilement.
+
+Alternative considérée :
+
+- JSP : il nous semblait que JSP possédait une courbe d'apprentissage plus élevée et nous parlait moins de part ses tags / mots-clés spécialisés. Aussi, pour modifier la vue, l'on doit recompiler et déployer tout le projet avec JSP tandis qu'avec Thymeleaf, modifier la vue et recharger la page suffit.
+
 # Environnement de déploiement
 
 - OS : Debian 11. Installé par défaut sur l'instance Amazon. Compatible avec Tomcat et MySQL
